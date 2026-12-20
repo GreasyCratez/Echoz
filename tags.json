@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "echoz",
+  "kind": "effect",
+  "style": "delay",
+  "family": "Delay",
+  "tags": ["ambient", "multi-tap", "freeze", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "delay", "reverb", "stereo"],
+  "vst3": "Fx|Delay"
+}

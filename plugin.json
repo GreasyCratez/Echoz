@@ -1,0 +1,28 @@
+{
+  "name": "Echoz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Echz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "ECHOZ",
+  "knobs": [
+    { "parameter": 1, "label": "E.Level" },
+    { "parameter": 3, "label": "Feedback" },
+    { "parameter": 4, "label": "S-Time" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 2, "label": "Tone" },
+    { "parameter": 7, "label": "Voice" },
+    { "parameter": 9, "label": "Motion" }
+  ],
+  "file32": "VST/echoz-arm32.so",
+  "file64": "VST/echoz-arm64.so",
+  "description": "A spread-echo ambience effect: neither delay nor reverb. The signal is split into bands that echo at different, spreading times, each repeat closing its own resonant filter, more the harder you play, around a small diffuse space. E.Level, Tone, Feedback and S-Time on the face; hold to freeze the sound; Pedal, Lush and Laser voices, and a circuit-bent BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
